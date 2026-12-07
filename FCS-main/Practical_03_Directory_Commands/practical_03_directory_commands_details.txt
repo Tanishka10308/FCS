@@ -1,7 +1,7 @@
 PRACTICAL 3
 ===========
 Course: Fundamentals of Computer Science (26CSE0107)
-Student: Kavisha | Roll No: 2610990084 | Group: G9
+Student: Tanishka | Roll No: 2610990095 | Group: G9
 
 Title:
 Execute Directory-oriented commands: cd, pwd, mkdir, rmdir and their options.
